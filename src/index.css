@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* background-image:"linear-gradient(to right, #3C3D37,  #021526, #3C3D37 )"; */
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  scrollbar-width: thin;
+  scrollbar-color: #021526 transparent;
+}
+
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* notes */
+/* green : #b2f1b2 , #66e466 backgroundColor:"#e6f4ea" 
+red : #ffb2b2 , #ff6666 */
+
+.table td,
+.table tr {
+  border-bottom: 0.2px solid #ddd;
+  font-size: 15px;
+  /* font-family:Arial, Helvetica, sans-serif; */
+  color: #222222 !important;
+  white-space: nowrap;
+  /* font-weight: 500; */
+}
+
+table .th{
+  font-weight: 600 !important;
+  color: #222222 !important;
+}
+
+.table td {
+  padding-right: 20px !important;
+  padding-left: 20px !important;
+  vertical-align: middle !important;
+}
+
+.table-responsive,
+.css-mdw2u7-MuiModal-root-MuiDialog-root .MuiDialogContent-root {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  /* For Firefox */
+  scrollbar-color: #ccc transparent;
+  /* Optional: color for Firefox */
+}
+
+.table-responsive::-webkit-scrollbar {
+  height: 6px;
+  /* 🔹 makes scrollbar thinner */
+}
+
+
+.table-custom {
+  background-color: red !important;
+}
